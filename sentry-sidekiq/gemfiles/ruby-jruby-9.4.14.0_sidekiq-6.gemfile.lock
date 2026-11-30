@@ -169,7 +169,7 @@ GEM
       jar-dependencies (>= 0.1.7)
     raabro (1.5.0)
     racc (1.8.1-java)
-    rack (2.2.25)
+    rack (2.2.26)
     rack-session (1.0.2)
       rack (< 3)
     rack-test (2.3.0)
@@ -267,10 +267,10 @@ GEM
     unicode (0.4.4.5-java)
     useragent (0.16.11)
     webrick (1.9.2)
-    websocket-driver (0.9.0-java)
+    websocket-driver (0.9.1-java)
       base64
       websocket-extensions (>= 0.2.0)
-    websocket-extensions (0.2.0)
+    websocket-extensions (0.3.0)
     zeitwerk (2.6.18)
 
 PLATFORMS
@@ -348,7 +348,7 @@ CHECKSUMS
   psych (5.5.0-java) sha256=3b7cf3684c44d049c3dee87ec4118ec9cd6ac714cbdcfba386997f96dbbd36ab
   raabro (1.5.0) sha256=3f998a7bc84f9c84df3ab580634d2e0a5bda4f0841168d56035f529c9877440a
   racc (1.8.1-java) sha256=54f2e6d1e1b91c154013277d986f52a90e5ececbe91465d29172e49342732b98
-  rack (2.2.25) sha256=a5b3cd8f2df29c36ede21aa797c21e643f06792fae7487926102e06abe6da0b8
+  rack (2.2.26) sha256=a0106d3ffa60a7c260ab5c6877d2c07f735c6d281a310335f027dc454c2fc2db
   rack-session (1.0.2) sha256=a02115e5420b4de036839b9811e3f7967d73446a554b42aa45106af335851d76
   rack-test (2.3.0) sha256=b118d177cc002c572fc1b6fd8d19c9ed5881a36e8d6f689f9e618f9f861241e8
   rackup (1.0.1) sha256=ba86604a28989fe1043bff20d819b360944ca08156406812dca6742b24b3c249
@@ -388,8 +388,8 @@ CHECKSUMS
   unicode (0.4.4.5-java) sha256=fa6eb747761a846015aa41a313c7565ba3c0de64b0cb7f31f5178fb021146e07
   useragent (0.16.11) sha256=700e6413ad4bb954bb63547fa098dddf7b0ebe75b40cc6f93b8d54255b173844
   webrick (1.9.2) sha256=beb4a15fc474defed24a3bda4ffd88a490d517c9e4e6118c3edce59e45864131
-  websocket-driver (0.9.0-java) sha256=dbd822383cf75bf7bb6a1ebdcf0a1aff78f3393220ca208bf53d44c1dfa09cc5
-  websocket-extensions (0.2.0) sha256=6fb0d0f687aa8adc8eafa5ce68db36dfd6a8ebf232515040ce27c33c1291e589
+  websocket-driver (0.9.1-java) sha256=98f209940a25d95828cc592b49a0cc0d7ca868789e41637b8acc201fe5ac7595
+  websocket-extensions (0.3.0) sha256=1492aabd79218294b564e67e9ee6a90abdac1a2981d35a49848bbc39754f0752
   zeitwerk (2.6.18) sha256=bd2d213996ff7b3b364cd342a585fbee9797dbc1c0c6d868dc4150cc75739781
 
 BUNDLED WITH
